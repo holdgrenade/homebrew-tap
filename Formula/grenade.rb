@@ -3,8 +3,8 @@
 class Grenade < Formula
   desc "Watch and drive AI coding agents in your Mac's terminals from your phone"
   homepage "https://www.holdgrenade.com"
-  url "https://github.com/holdgrenade/grenade-cli/releases/download/v1.0.148/holdgrenade-cli-1.0.148.tgz"
-  sha256 "75100ba0a7594e35fc5d328ed60f06cfdc924b07acff03a9c172a62fba530733"
+  url "https://github.com/holdgrenade/grenade-cli/releases/download/v1.0.149/holdgrenade-cli-1.0.149.tgz"
+  sha256 "8fc2f974b65724e8b25cd15a375df5f1c289143dcc42645374f6be590daf473b"
   license "MIT"
 
   depends_on :macos
